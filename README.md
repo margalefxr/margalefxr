@@ -17,7 +17,7 @@
 ## 🧭 Qué hago ahora
 
 - **SGSI ISO/IEC 27001:2022** (dic 2026): fase documental de un SGSI.
-- **Seccion9** (sep – nov 2026): Junior Cyber Security Analyst. Auditorías EASM, honeypot T-Pot con ELK, correlación con Wazuh, Suricata y Zeek, y hardening con Ansible.
+- **Seccion9** (sep – nov 2026): Cyber Security Analyst. Auditorías EASM, honeypot T-Pot con ELK, correlación con Wazuh, Suricata y Zeek, y hardening con Ansible.
 - **Glovo - Delivery Hero** (2020 – 2026): L3/SRE. Incidentes de producción, RCA, CloudTrail en Datadog, IAM y RBAC en Okta.
 
 Mi forma de trabajar es siempre la misma: activo → riesgo → hallazgo con evidencia → control normativo → corrección priorizada por impacto.
