@@ -2,40 +2,43 @@
 
 # Hola, soy Xavier 👋
 
-**Junior SOC & GRC Analyst · Blue Team & Incident Response · ISO 27001 & ENS · MITRE ATT&CK**
-Más de 6 años en operaciones IT / soporte L3-SRE en producción, reconvertido a ciberseguridad defensiva y gestión de riesgo.
+**SOC & GRC Analyst · ISO/IEC 27001:2022 · Blue Team & Incident Response · MITRE ATT&CK**
+6+ años en operaciones de producción (L3/SRE en Glovo - Delivery Hero), ahora en ciberseguridad defensiva y gestión del riesgo.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/xaviermargaleftech/)
 [![Email](https://img.shields.io/badge/Email-margalef.xr%40gmail.com-333?style=flat&logo=gmail&logoColor=white)](mailto:margalef.xr@gmail.com)
 ![Location](https://img.shields.io/badge/Barcelona-Spain-lightgrey)
+![MS SC-200](https://img.shields.io/badge/MS%20SC--200-En%20preparaci%C3%B3n-informational)
 
 </div>
 
 ---
 
-## 🧭 Qué hago ahora mismo
+## 🧭 Qué hago ahora
 
-Trabajo como **Junior Cyber Security Analyst en Seccion9** (EASM, correlación de amenazas SIEM/NIDS, hardening post-auditoría) y colaboro de forma independiente en auditorías de ciberseguridad reales para pequeñas empresas, aplicando siempre la misma lógica: identificación de activos → análisis de riesgo (MAGERIT/ENS) → hallazgo trazable a evidencia → corrección priorizada por impacto, conectado con el marco normativo real (ISO 27001, RGPD, NIS2) y no solo con el hallazgo técnico aislado.
+- **ActionTracker** (dic 2026 – hoy): coordino la fase inicial de un SGSI **ISO/IEC 27001:2022** con objetivo de certificación en 2027: análisis de brechas del Anexo A, riesgos con MAGERIT v3, plan de tratamiento y SoA.
+- **Seccion9** (sep – nov 2026): Junior Cyber Security Analyst. Auditorías EASM, honeypot T-Pot con ELK, correlación con Wazuh, Suricata y Zeek, y hardening con Ansible.
+- **Glovo - Delivery Hero** (2020 – 2026): L3/SRE. Incidentes de producción, RCA, CloudTrail en Datadog, IAM y RBAC en Okta.
 
-Vengo de 6 años en soporte técnico L3/SRE (Glovo - Delivery Hero, Webhelp), lo que me da una perspectiva operativa poco habitual en perfiles junior de seguridad: he vivido del otro lado el impacto real de un incidente en producción, no solo el laboratorio.
+Mi forma de trabajar es siempre la misma: activo → riesgo → hallazgo con evidencia → control normativo → corrección priorizada por impacto.
 
-## 📌 Repositorios
+## 📌 Por dónde empezar
 
-| Repositorio | Qué es |
+| Repositorio | Qué vas a ver |
 |---|---|
-| [**CyberOps-Portfolio**](https://github.com/margalefxr/CyberOps-Portfolio) | Portfolio principal — auditorías reales (anonimizadas) y laboratorios de GRC, pentesting, SOC/IR, con enfoque GRC-first (ISO 27001, ENS/MAGERIT, RGPD, NIS2, supply chain) |
-| [**MSA-Playbook**](https://github.com/margalefxr/MSA-Playbook) | Metodología propia de auditoría/pentesting (MSA) — de reconocimiento a informe final, usada en las auditorías reales del portfolio |
-| [**OpsMatrix Lab**](https://github.com/margalefxr/opsmatrix-lab) | Infraestructura defensiva por capas (Suricata IDS, segmentación de red, TLS 1.3, PKI propia) bajo Defense-in-Depth y Zero Trust |
-| [**pe89-chacha20**](https://github.com/margalefxr/pe89-chacha20) | Implementación y análisis de seguridad de ChaCha20 / Diffie-Hellman, con tests y trazabilidad de decisiones |
+| [**CyberOps-Portfolio**](https://github.com/margalefxr/CyberOps-Portfolio) | Auditorías reales anonimizadas y laboratorios de SOC/IR, gestión de vulnerabilidades y GRC |
+| [**OpsMatrix Lab**](https://github.com/margalefxr/opsmatrix-lab) | Infraestructura defensiva por capas: PKI propia, Nginx con TLS 1.2/1.3, redes segmentadas, Suricata, evidencias |
+| [**Logisticfy · ISO 27001**](https://github.com/margalefxr/pe-90-1-logisticfy) | Marco de protección y programa de concienciación para una pyme (ISO 27001/27002/27005, RGPD) |
+| [**MSA-Playbook**](https://github.com/margalefxr/MSA-Playbook) | Metodología propia de auditoría, de reconocimiento a informe, con cada hallazgo ligado a su control |
 
-## 🛠️ Stack técnico
+## 🛠️ Stack
 
-**Seguridad ofensiva / recon:** Nmap · Burp Suite · OWASP ZAP · Metasploit · OpenVAS · WPScan · Kali Linux
-**SOC / Blue Team:** Wazuh · Suricata · Zeek · T-Pot (honeypot) · Elastic Stack / Kibana · Microsoft Sentinel · Datadog · Grafana
-**IAM / Cloud:** Okta · Entra ID · RBAC/PoLP · AWS (EC2, S3, IAM, WAF, CloudTrail)
-**Metodologías y normativa:** MAGERIT v3 · ENS (RD 311/2022) · ISO/IEC 27001:2022 · NIST SP 800-115 · MITRE ATT&CK · CIS Controls v8 · RGPD/LOPDGDD · NIS2
-**Automatización:** Ansible · Docker · Python · Bash · Git
+**SOC / Blue Team:** Microsoft Sentinel (KQL) · Splunk · Elastic/Kibana · Wazuh · Suricata · Zeek · Sysmon · T-Pot · Datadog · Grafana
+**GRC:** ISO/IEC 27001:2022 · ISO 27002/27005 · ENS (RD 311/2022) · MAGERIT v3 · NIST CSF · CIS Controls v8 · RGPD/LOPDGDD · NIS2
+**Cloud e identidad:** AWS (CloudTrail, IAM) · Google Cloud · Okta · RBAC/mínimo privilegio
+**Ofensiva y vulnerabilidades:** Nmap · Burp Suite · OWASP ZAP · OpenVAS · WPScan · Metasploit · Kali
+**Automatización:** Python · Bash · PowerShell · Ansible · Docker · Git · SQL
 
 ## 📫 Contacto
 
-[LinkedIn](https://www.linkedin.com/in/xaviermargaleftech/) · [margalef.xr@gmail.com](mailto:margalef.xr@gmail.com) · Barcelona, España
+[LinkedIn](https://www.linkedin.com/in/xaviermargaleftech/) · [margalef.xr@gmail.com](mailto:margalef.xr@gmail.com) · Barcelona
