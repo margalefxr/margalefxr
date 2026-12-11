@@ -2,7 +2,7 @@
 
 # Hola, soy Xavier 👋
 
-**SOC & GRC Analyst · ISO/IEC 27001:2022 · Blue Team & Incident Response · MITRE ATT&CK**
+**SOC & GRC Analyst · ISO/IEC 27001:2022 · Blue Team & Incident Response · MITRE ATT&CK**<br>
 6+ años en operaciones de producción (L3/SRE en Glovo - Delivery Hero), ahora en ciberseguridad defensiva y gestión del riesgo.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/xaviermargaleftech/)
