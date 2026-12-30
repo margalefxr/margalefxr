@@ -2,7 +2,7 @@
 
 # Hola, soy Xavier 👋
 
-**GRC Analyst · SGSI ISO/IEC 27001:2022 · Gestión de riesgos · SOC e Incident Response**<br>
+**Consultor GRC · SGSI ISO/IEC 27001:2022 · Gestión de riesgos · SOC e Incident Response**<br>
 7 años en IT, los últimos como L3/SRE en producción en Glovo (Delivery Hero). Ahora en gobierno, riesgo y cumplimiento, con base técnica de operaciones.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/xaviermargaleftech/)
