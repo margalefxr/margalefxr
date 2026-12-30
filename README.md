@@ -15,11 +15,11 @@
 
 ## 🧭 Lo último
 
-- **SGSI ISO/IEC 27001:2022** (dic 2026): coordiné un equipo de cuatro personas en la fase documental de un SGSI: documentos de las cláusulas 4 a 10, metodología y registro de riesgos, declaración de aplicabilidad de 93 controles, plan de tratamiento, objetivos, indicadores y programa de auditoría interna.
-- **Seccion9** (sep – nov 2026): Cyber Security Analyst. Auditorías EASM, honeypot T-Pot con ELK, correlación con Wazuh, Suricata y Zeek, y hardening con Ansible.
-- **Glovo - Delivery Hero** (2020 – 2026): de Technical Support Engineer a Senior L3/SRE. Incidentes de producción, RCA, CloudTrail en Datadog, IAM y RBAC en Okta.
+- **SGSI ISO/IEC 27001:2022** (dic 2026): coordiné a un equipo de cuatro en la fase documental de un sistema de gestión de seguridad de la información (SGSI). Redacté los documentos de las cláusulas 4 a 10, el registro de riesgos, la declaración de aplicabilidad (SoA) de 93 controles y el plan de tratamiento.
+- **Seccion9** (sep – nov 2026): Cyber Security Analyst. Auditorías de superficie de ataque externa (EASM), honeypot T-Pot con ELK, correlación con Wazuh, Suricata y Zeek, y bastionado con Ansible.
+- **Glovo - Delivery Hero** (2020 – 2026): de Technical Support Engineer a Senior L3/SRE. Incidentes de producción con análisis de causa raíz, logs de CloudTrail en Datadog, y gestión de accesos (IAM) y roles (RBAC) en Okta.
 
-Mi forma de trabajar: activo → riesgo → control → medida → prueba con fecha. Si un eslabón falta, se apunta como carencia.
+Cómo trabajo: activo → riesgo → control → medida → prueba con fecha. Si falta un eslabón, se apunta como carencia.
 
 ## 📌 Por dónde empezar
 
@@ -32,7 +32,7 @@ Mi forma de trabajar: activo → riesgo → control → medida → prueba con fe
 
 ## 🛠️ Con qué trabajo
 
-**GRC:** ISO/IEC 27001:2022 · ISO 27002/27005 · MAGERIT v3 · ENS (RD 311/2022) · NIS2 · RGPD/LOPDGDD · NIST CSF · CIS Controls
+**GRC:** ISO/IEC 27001:2022 · ISO 27002/27005 · MAGERIT v3 · Esquema Nacional de Seguridad (ENS) · NIS2 · RGPD/LOPDGDD · NIST CSF · CIS Controls
 **SOC / Blue Team:** Wazuh · Suricata · Zeek · Elastic/Kibana · T-Pot · Microsoft Sentinel (KQL) · Splunk · Sysmon · Datadog · Grafana
 **Cloud e identidad:** AWS (CloudTrail, IAM) · Google Cloud · Okta · RBAC y mínimo privilegio
 **Vulnerabilidades:** Nmap · Burp Suite · OWASP ZAP · OpenVAS · WPScan · Kali
