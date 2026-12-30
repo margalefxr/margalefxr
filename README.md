@@ -24,7 +24,7 @@ GRC:
 Base técnica:
 
 - [OpsMatrix Lab](https://github.com/margalefxr/opsmatrix-lab): infraestructura en Docker con PKI propia, Nginx con TLS 1.2/1.3, la base de datos en una red sin salida y Suricata.
-- [Laboratorios SOC e IR](https://github.com/margalefxr/CyberOps-Portfolio#-laboratorios-y-ejercicios-formativos): un contenedor no autorizado, el forense de un incidente y caza de amenazas con MITRE ATT&CK.
+- [Laboratorios SOC e IR](https://github.com/margalefxr/CyberOps-Portfolio#laboratorios-y-ejercicios-formativos): un contenedor no autorizado, el forense de un incidente y caza de amenazas con MITRE ATT&CK.
 
 ## Con qué trabajo
 
