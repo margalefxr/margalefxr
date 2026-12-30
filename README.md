@@ -2,41 +2,40 @@
 
 # Hola, soy Xavier 👋
 
-**SOC & GRC Analyst · ISO/IEC 27001:2022 · Blue Team & Incident Response · MITRE ATT&CK**<br>
-6+ años en operaciones de producción (L3/SRE en Glovo - Delivery Hero), ahora en ciberseguridad defensiva y gestión del riesgo.
+**GRC Analyst · SGSI ISO/IEC 27001:2022 · Gestión de riesgos · SOC e Incident Response**<br>
+7 años en IT, los últimos como L3/SRE en producción en Glovo (Delivery Hero). Ahora en gobierno, riesgo y cumplimiento, con base técnica de operaciones.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/xaviermargaleftech/)
 [![Email](https://img.shields.io/badge/Email-margalef.xr%40gmail.com-333?style=flat&logo=gmail&logoColor=white)](mailto:margalef.xr@gmail.com)
 ![Location](https://img.shields.io/badge/Barcelona-Spain-lightgrey)
-![MS SC-200](https://img.shields.io/badge/MS%20SC--200-En%20preparaci%C3%B3n-informational)
 
 </div>
 
 ---
 
-## 🧭 Qué hago ahora
+## 🧭 Lo último
 
-- **SGSI ISO/IEC 27001:2022** (dic 2026): fase documental de un SGSI.
+- **SGSI ISO/IEC 27001:2022** (dic 2026): coordiné un equipo de cuatro personas en la fase documental de un SGSI: documentos de las cláusulas 4 a 10, metodología y registro de riesgos, declaración de aplicabilidad de 93 controles, plan de tratamiento, objetivos, indicadores y programa de auditoría interna.
 - **Seccion9** (sep – nov 2026): Cyber Security Analyst. Auditorías EASM, honeypot T-Pot con ELK, correlación con Wazuh, Suricata y Zeek, y hardening con Ansible.
-- **Glovo - Delivery Hero** (2020 – 2026): L3/SRE. Incidentes de producción, RCA, CloudTrail en Datadog, IAM y RBAC en Okta.
+- **Glovo - Delivery Hero** (2020 – 2026): de Technical Support Engineer a Senior L3/SRE. Incidentes de producción, RCA, CloudTrail en Datadog, IAM y RBAC en Okta.
 
-Mi forma de trabajar es siempre la misma: activo → riesgo → hallazgo con evidencia → control normativo → corrección priorizada por impacto.
+Mi forma de trabajar: activo → riesgo → control → medida → prueba con fecha. Si un eslabón falta, se apunta como carencia.
 
 ## 📌 Por dónde empezar
 
 | Repositorio | Qué vas a ver |
 |---|---|
-| [**CyberOps-Portfolio**](https://github.com/margalefxr/CyberOps-Portfolio) | Auditorías reales anonimizadas y laboratorios de SOC/IR, gestión de vulnerabilidades y GRC |
-| [**OpsMatrix Lab**](https://github.com/margalefxr/opsmatrix-lab) | Infraestructura defensiva por capas: PKI propia, Nginx con TLS 1.2/1.3, redes segmentadas, Suricata, evidencias |
 | [**Logisticfy · ISO 27001**](https://github.com/margalefxr/pe-90-1-logisticfy) | Marco de protección y programa de concienciación para una pyme (ISO 27001/27002/27005, RGPD) |
 | [**MSA-Playbook**](https://github.com/margalefxr/MSA-Playbook) | Metodología propia de auditoría, de reconocimiento a informe, con cada hallazgo ligado a su control |
+| [**CyberOps-Portfolio**](https://github.com/margalefxr/CyberOps-Portfolio) | Auditorías reales anonimizadas y laboratorios de SOC/IR, gestión de vulnerabilidades y riesgos con MAGERIT |
+| [**OpsMatrix Lab**](https://github.com/margalefxr/opsmatrix-lab) | Infraestructura defensiva por capas: PKI propia, Nginx con TLS 1.2/1.3, redes segmentadas, Suricata, evidencias |
 
-## 🛠️ Stack
+## 🛠️ Con qué trabajo
 
-**SOC / Blue Team:** Microsoft Sentinel (KQL) · Splunk · Elastic/Kibana · Wazuh · Suricata · Zeek · Sysmon · T-Pot · Datadog · Grafana
-**GRC:** ISO/IEC 27001:2022 · ISO 27002/27005 · ENS (RD 311/2022) · MAGERIT v3 · NIST CSF · CIS Controls v8 · RGPD/LOPDGDD · NIS2
-**Cloud e identidad:** AWS (CloudTrail, IAM) · Google Cloud · Okta · RBAC/mínimo privilegio
-**Ofensiva y vulnerabilidades:** Nmap · Burp Suite · OWASP ZAP · OpenVAS · WPScan · Metasploit · Kali
+**GRC:** ISO/IEC 27001:2022 · ISO 27002/27005 · MAGERIT v3 · ENS (RD 311/2022) · NIS2 · RGPD/LOPDGDD · NIST CSF · CIS Controls
+**SOC / Blue Team:** Wazuh · Suricata · Zeek · Elastic/Kibana · T-Pot · Microsoft Sentinel (KQL) · Splunk · Sysmon · Datadog · Grafana
+**Cloud e identidad:** AWS (CloudTrail, IAM) · Google Cloud · Okta · RBAC y mínimo privilegio
+**Vulnerabilidades:** Nmap · Burp Suite · OWASP ZAP · OpenVAS · WPScan · Kali
 **Automatización:** Python · Bash · PowerShell · Ansible · Docker · Git · SQL
 
 ## 📫 Contacto
