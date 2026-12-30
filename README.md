@@ -15,7 +15,7 @@
 
 ## Lo último
 
-- **SGSI ISO/IEC 27001:2022** (dic 2026): coordiné a un equipo de cuatro en la fase documental de un sistema de gestión de seguridad de la información (SGSI). Redacté los documentos de las cláusulas 4 a 10, el registro de riesgos, la declaración de aplicabilidad (SoA) de 93 controles y el plan de tratamiento.
+- **SGSI ISO/IEC 27001:2022** (dic 2026): coordiné a un equipo de cuatro en la fase documental de un sistema de gestión de seguridad de la información (SGSI). Redacté los documentos de las cláusulas 4 a 10, el registro de riesgos, la declaración de aplicabilidad (SoA) de 93 controles y el plan de tratamiento. El método está publicado en [iso27001-isms-kit](https://github.com/margalefxr/iso27001-isms-kit).
 - **Seccion9** (sep – nov 2026): Cyber Security Analyst. Auditorías de superficie de ataque externa (EASM), honeypot T-Pot con ELK, correlación con Wazuh, Suricata y Zeek, y bastionado con Ansible.
 - **Glovo - Delivery Hero** (2020 – 2026): de Technical Support Engineer a Senior L3/SRE. Incidentes de producción con análisis de causa raíz, logs de CloudTrail en Datadog, y gestión de accesos (IAM) y roles (RBAC) en Okta.
 
@@ -25,6 +25,7 @@ Cómo trabajo: activo → riesgo → control → medida → prueba con fecha. Si
 
 | Repositorio | Qué vas a ver |
 |---|---|
+| [**SGSI ISO 27001 · caso y kit**](https://github.com/margalefxr/iso27001-isms-kit) | Caso práctico razonado de una pyme ficticia: riesgos tratados y aceptados, alternativas descartadas, coste y controles excluidos con motivo. Con el método y las plantillas detrás |
 | [**CyberOps-Portfolio**](https://github.com/margalefxr/CyberOps-Portfolio) | Dos auditorías reales anonimizadas, cada hallazgo con su evidencia y su control de ISO 27001, ENS o NIS2, y evaluaciones de riesgo con MAGERIT v3 |
 | [**Logisticfy · ISO 27001**](https://github.com/margalefxr/pe-90-1-logisticfy) | Marco de protección y programa de concienciación para una pyme (ISO 27001/27002/27005, RGPD) |
 | [**MSA-Playbook**](https://github.com/margalefxr/MSA-Playbook) | Metodología propia de auditoría, de reconocimiento a informe, con cada hallazgo ligado a su control |
