@@ -13,7 +13,7 @@
 
 ---
 
-## 🧭 Lo último
+## Lo último
 
 - **SGSI ISO/IEC 27001:2022** (dic 2026): coordiné a un equipo de cuatro en la fase documental de un sistema de gestión de seguridad de la información (SGSI). Redacté los documentos de las cláusulas 4 a 10, el registro de riesgos, la declaración de aplicabilidad (SoA) de 93 controles y el plan de tratamiento.
 - **Seccion9** (sep – nov 2026): Cyber Security Analyst. Auditorías de superficie de ataque externa (EASM), honeypot T-Pot con ELK, correlación con Wazuh, Suricata y Zeek, y bastionado con Ansible.
@@ -21,23 +21,29 @@
 
 Cómo trabajo: activo → riesgo → control → medida → prueba con fecha. Si falta un eslabón, se apunta como carencia.
 
-## 📌 Por dónde empezar
+## Por dónde empezar
 
 | Repositorio | Qué vas a ver |
 |---|---|
+| [**CyberOps-Portfolio**](https://github.com/margalefxr/CyberOps-Portfolio) | Dos auditorías reales anonimizadas, cada hallazgo con su evidencia y su control de ISO 27001, ENS o NIS2, y evaluaciones de riesgo con MAGERIT v3 |
 | [**Logisticfy · ISO 27001**](https://github.com/margalefxr/pe-90-1-logisticfy) | Marco de protección y programa de concienciación para una pyme (ISO 27001/27002/27005, RGPD) |
 | [**MSA-Playbook**](https://github.com/margalefxr/MSA-Playbook) | Metodología propia de auditoría, de reconocimiento a informe, con cada hallazgo ligado a su control |
-| [**CyberOps-Portfolio**](https://github.com/margalefxr/CyberOps-Portfolio) | Auditorías reales anonimizadas y laboratorios de SOC/IR, gestión de vulnerabilidades y riesgos con MAGERIT |
+
+## Base técnica
+
+| Repositorio | Qué vas a ver |
+|---|---|
 | [**OpsMatrix Lab**](https://github.com/margalefxr/opsmatrix-lab) | Infraestructura defensiva por capas: PKI propia, Nginx con TLS 1.2/1.3, redes segmentadas, Suricata, evidencias |
+| [**Laboratorios SOC e IR**](https://github.com/margalefxr/CyberOps-Portfolio#-laboratorios-y-ejercicios-formativos) | Investigación de un contenedor no autorizado, forense de un incidente y caza de amenazas con MITRE ATT&CK |
 
-## 🛠️ Con qué trabajo
+## Con qué trabajo
 
-**GRC:** ISO/IEC 27001:2022 · ISO 27002/27005 · MAGERIT v3 · Esquema Nacional de Seguridad (ENS) · NIS2 · RGPD/LOPDGDD · NIST CSF · CIS Controls
-**SOC / Blue Team:** Wazuh · Suricata · Zeek · Elastic/Kibana · T-Pot · Microsoft Sentinel (KQL) · Splunk · Sysmon · Datadog · Grafana
-**Cloud e identidad:** AWS (CloudTrail, IAM) · Google Cloud · Okta · RBAC y mínimo privilegio
-**Vulnerabilidades:** Nmap · Burp Suite · OWASP ZAP · OpenVAS · WPScan · Kali
-**Automatización:** Python · Bash · PowerShell · Ansible · Docker · Git · SQL
+- **GRC:** ISO/IEC 27001:2022 · ISO 27002/27005 · MAGERIT v3 · Esquema Nacional de Seguridad (ENS) · NIS2 · RGPD/LOPDGDD · NIST CSF · CIS Controls
+- **SOC / Blue Team:** Wazuh · Suricata · Zeek · Elastic/Kibana · T-Pot · Microsoft Sentinel (KQL) · Splunk · Sysmon · Datadog · Grafana
+- **Cloud e identidad:** AWS (CloudTrail, IAM) · Google Cloud · Okta · RBAC y mínimo privilegio
+- **Automatización:** Python · Bash · PowerShell · Ansible · Docker · Git · SQL
+- **Vulnerabilidades:** Nmap · Burp Suite · OWASP ZAP · OpenVAS · WPScan · Kali
 
-## 📫 Contacto
+## Contacto
 
 [LinkedIn](https://www.linkedin.com/in/xaviermargaleftech/) · [margalef.xr@gmail.com](mailto:margalef.xr@gmail.com) · Barcelona
