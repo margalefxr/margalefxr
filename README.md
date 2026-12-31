@@ -10,7 +10,7 @@ Llevo 7 años en IT. Casi seis fueron en Glovo (Delivery Hero), los dos últimos
 
 - **SGSI ISO/IEC 27001:2022** (dic 2026). Coordiné a un equipo de cuatro en la fase documental de un sistema de gestión de seguridad de la información (SGSI). Redacté los documentos de las cláusulas 4 a 10, el registro de riesgos, la declaración de aplicabilidad (SoA) de 93 controles y el plan de tratamiento. El método lo he publicado en [iso27001-isms-kit](https://github.com/margalefxr/iso27001-isms-kit).
 - **Seccion9** (sep – nov 2026), Cyber Security Analyst. Auditorías de superficie de ataque externa (EASM), un honeypot T-Pot con ELK, correlación con Wazuh, Suricata y Zeek, y bastionado con Ansible.
-- **Glovo - Delivery Hero** (2020 – 2026). Empecé como Technical Support Engineer y acabé de Senior L3/SRE. Análisis de causa raíz de incidentes, logs de CloudTrail en Datadog y gestión de accesos (IAM) y roles (RBAC) en Okta.
+- **Glovo - Delivery Hero** (2020 – 2026). Empecé como Technical Support Engineer y acabé de Senior L3/SRE. Análisis de causa raíz de incidentes, logs de CloudTrail en Datadog y soporte a la gestión de identidades y accesos (IAM) con SailPoint, Okta y OneLogin: altas y bajas, permisos, grupos, roles RBAC y revisiones de accesos.
 
 ## Por dónde empezar
 
@@ -30,6 +30,6 @@ Base técnica:
 
 - GRC: ISO/IEC 27001:2022, ISO 27002/27005, MAGERIT v3, Esquema Nacional de Seguridad (ENS), NIS2, RGPD/LOPDGDD, NIST CSF, CIS Controls
 - SOC / Blue Team: Wazuh, Suricata, Zeek, Elastic/Kibana, T-Pot, Microsoft Sentinel (KQL), Splunk, Sysmon, Datadog, Grafana
-- Cloud e identidad: AWS (CloudTrail, IAM), Google Cloud, Okta, RBAC y mínimo privilegio
+- Cloud e identidad: AWS (CloudTrail, IAM), Google Cloud, Google Workspace, SailPoint, Okta, OneLogin, RBAC y mínimo privilegio
 - Automatización: Python, Bash, PowerShell, Ansible, Docker, Git, SQL
 - Vulnerabilidades: Nmap, Burp Suite, OWASP ZAP, OpenVAS, WPScan, Kali
